@@ -1,0 +1,5 @@
+use vendas
+
+ALTER TABLE Itens
+DROP PRIMARY KEY,
+ADD PRIMARY KEY (Num_Item);
